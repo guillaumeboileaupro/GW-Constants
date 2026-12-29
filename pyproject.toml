@@ -1,0 +1,11 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "gw-constants"
+version = "0.1.0"
+requires-python = ">=3.10"
+license = {text = "GPL-3.0-only"}
+description = "Generated versioned SI physical and detector reference constants"
+[tool.setuptools.packages.find]
+where = ["python"]
