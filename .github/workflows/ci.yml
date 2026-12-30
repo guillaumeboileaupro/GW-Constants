@@ -25,3 +25,9 @@ jobs:
           cmake -S tests/installed -B /tmp/gw-constants-consumer -DCMAKE_PREFIX_PATH=/tmp/gw-constants-relocated
           cmake --build /tmp/gw-constants-consumer
           ctest --test-dir /tmp/gw-constants-consumer --output-on-failure
+      - name: Qualify Rust and Python distributions
+        run: |
+          python3 -m venv /tmp/gw-constants-build-env
+          export PATH="/tmp/gw-constants-build-env/bin:$PATH"
+          python3 -m pip install build 'setuptools>=77' wheel
+          bash scripts/qualify-packages.sh /tmp/gw-constants-packages

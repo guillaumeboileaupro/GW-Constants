@@ -4,6 +4,7 @@
 - [x] Generate Rust, C++ and Python artifacts and bitwise parity tests.
 - [ ] Integrate pinned catalog across active GW repositories, preserving reference fixtures.
 - [ ] Audit additional astronomical/time/mission constants and source uncertainty before adding them.
+- [x] Build Rust and Python 0.1.0 artifacts and qualify them on Linux x86_64 (Cargo 1.98, Python 3.10). An offline Rust consumer compiled from the unpacked crate and verified its version and binary64 value. The wheel built from the sdist installed offline in a fresh virtual environment and passed the catalog manifest test (1/1). CI repeats both checks.
 - [ ] Provide signed versioned Rust/Python packages.
 - [x] Qualify the CMake installation locally with a relocated prefix and a standalone consumer using `find_package(gw_constants 0.1.0 EXACT CONFIG REQUIRED)` and `gw::gw_constants`. Linux x86_64, GCC 11.4, CMake 3.22.1: discovery failed before the fix and the installed binary64 parity test passed after it (1/1). CI runs the same installation check on Ubuntu. Release publication and downstream integration remain open.
 

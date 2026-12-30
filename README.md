@@ -36,4 +36,11 @@ the installation prefix to `CMAKE_PREFIX_PATH`. Load version 0.1.0 with
 `find_package(gw_constants 0.1.0 CONFIG REQUIRED)` and link to
 `gw::gw_constants`.
 
+On Linux, build and verify the versioned Rust crate, Python source
+distribution and wheel with `bash scripts/qualify-packages.sh OUTPUT_DIR`.
+Use Python 3.10 or later with `build`, `setuptools>=77` and `wheel`
+installed in your build environment. The check compiles an external Rust
+consumer against the unpacked crate and installs the wheel in a fresh
+virtual environment before checking its catalog.
+
 License GPL-3.0-only.
