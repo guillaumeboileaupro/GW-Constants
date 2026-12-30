@@ -32,8 +32,8 @@ The catalog hash records exact contents; pin compatible Git commits or
 released versions. `python3 scripts/generate.py --check` detects drift.
 CI checks bitwise parity in native Rust and C++ and exact Python values.
 For CMake consumers, install the package with `cmake --install` and add
-the installation prefix to `CMAKE_PREFIX_PATH`. Load version 0.1.0 with
-`find_package(gw_constants 0.1.0 CONFIG REQUIRED)` and link to
+the installation prefix to `CMAKE_PREFIX_PATH`. Load version 0.1.1 with
+`find_package(gw_constants 0.1.1 CONFIG REQUIRED)` and link to
 `gw::gw_constants`.
 
 On Linux, build and verify the versioned Rust crate, Python source

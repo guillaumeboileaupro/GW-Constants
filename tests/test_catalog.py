@@ -20,3 +20,7 @@ class CatalogTests(unittest.TestCase):
         self.assertTrue(math.isclose(c.MPC_M,1e6*648000*c.AU_M/math.pi,rel_tol=2e-16))
         self.assertEqual(c.LISA_NOMINAL_ARM_M,2.5e9)
         self.assertEqual(c.ET_TRIANGLE_2020_ARM_M,1e4)
+        self.assertTrue(math.isclose(c.PC_M, 648000 * c.AU_M / math.pi, rel_tol=2e-16))
+        self.assertTrue(math.isclose(c.MPC_M, 1e6 * c.PC_M, rel_tol=2e-16))
+        self.assertEqual(c.JULIAN_YEAR_S, 365.25 * 86400)
+        self.assertEqual(c.SOLAR_NOMINAL_GM_M3_S2, 132712440 * 10**12)

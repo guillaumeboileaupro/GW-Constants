@@ -1,5 +1,5 @@
 cmake_minimum_required(VERSION 3.20)
-project(gw_constants VERSION 0.1.0 LANGUAGES CXX)
+project(gw_constants VERSION 0.1.1 LANGUAGES CXX)
 add_library(gw_constants INTERFACE)
 target_include_directories(gw_constants INTERFACE "$<BUILD_INTERFACE:${CMAKE_CURRENT_SOURCE_DIR}/include>" "$<INSTALL_INTERFACE:include>")
 target_compile_features(gw_constants INTERFACE cxx_std_17)

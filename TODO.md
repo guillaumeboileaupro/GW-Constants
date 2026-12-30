@@ -15,4 +15,5 @@
 - [x] Validate shared Rust/C++/Python binary64 representation on pull request and main.
 - [ ] Prepare compatible distribution/tag versions for consumers without direct Git dependencies; preserve cross-repository version compatibility.
 - [ ] CATpyLISA: qualify historical reference sets (rounded parsec, solar mass and pinned Astropy/lisaconstants) explicitly before changing the standalone published package. No universal reclassification or implicit recalibration.
-- [ ] Extend the catalog only from verified references and actual usage (nominal solar mass parameter, parsec, Julian year, additional SI units), with uncertainty classifications and parity. Hubble parameter and model-specific values stay explicit parameters.
+- [x] Add the IAU parsec, Julian year and nominal solar mass parameter in development catalog 0.1.1, with Python reference checks and binary64 parity across Rust, C++ and Python.
+- [ ] Audit additional SI units against actual usage and primary references. Hubble parameter and model-specific values stay explicit parameters.
