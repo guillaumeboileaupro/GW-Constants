@@ -4,7 +4,8 @@
 - [x] Generate Rust, C++ and Python artifacts and bitwise parity tests.
 - [ ] Integrate pinned catalog across active GW repositories, preserving reference fixtures.
 - [ ] Audit additional astronomical/time/mission constants and source uncertainty before adding them.
-- [ ] Provide signed versioned Rust/Python packages and CMake installation qualification.
+- [ ] Provide signed versioned Rust/Python packages.
+- [x] Qualify the CMake installation locally with a relocated prefix and a standalone consumer using `find_package(gw_constants 0.1.0 EXACT CONFIG REQUIRED)` and `gw::gw_constants`. Linux x86_64, GCC 11.4, CMake 3.22.1: discovery failed before the fix and the installed binary64 parity test passed after it (1/1). CI runs the same installation check on Ubuntu. Release publication and downstream integration remain open.
 
 ## Migration evidence
 

@@ -17,3 +17,11 @@ jobs:
       - run: PYTHONPATH=python python3 -m unittest discover -s tests -v
       - run: cargo test --offline
       - run: g++ -std=c++20 -Wall -Wextra -Werror -pedantic -Iinclude tests/parity.cpp -o /tmp/gw-constant-parity && /tmp/gw-constant-parity
+      - name: Qualify relocated CMake installation
+        run: |
+          cmake -S . -B /tmp/gw-constants-build
+          cmake --install /tmp/gw-constants-build --prefix /tmp/gw-constants-install
+          mv /tmp/gw-constants-install /tmp/gw-constants-relocated
+          cmake -S tests/installed -B /tmp/gw-constants-consumer -DCMAKE_PREFIX_PATH=/tmp/gw-constants-relocated
+          cmake --build /tmp/gw-constants-consumer
+          ctest --test-dir /tmp/gw-constants-consumer --output-on-failure
