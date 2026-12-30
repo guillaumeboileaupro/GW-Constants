@@ -16,4 +16,5 @@
 - [ ] Prepare compatible distribution/tag versions for consumers without direct Git dependencies; preserve cross-repository version compatibility.
 - [ ] CATpyLISA: qualify historical reference sets (rounded parsec, solar mass and pinned Astropy/lisaconstants) explicitly before changing the standalone published package. No universal reclassification or implicit recalibration.
 - [x] Add the IAU parsec, Julian year and nominal solar mass parameter in development catalog 0.1.1, with Python reference checks and binary64 parity across Rust, C++ and Python.
-- [ ] Audit additional SI units against actual usage and primary references. Hubble parameter and model-specific values stay explicit parameters.
+- [x] Audit the 23 local GW checkouts for shared constants and add the verified hour, day, kilometre and gigaparsec conversions. See [audit and usage inventory](docs/CONSTANTS_AUDIT.md).
+- [ ] Qualify the remaining historical mass and distance references before changing consumer results. Hubble parameter and model-specific values stay explicit inputs.

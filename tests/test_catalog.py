@@ -24,3 +24,7 @@ class CatalogTests(unittest.TestCase):
         self.assertTrue(math.isclose(c.MPC_M, 1e6 * c.PC_M, rel_tol=2e-16))
         self.assertEqual(c.JULIAN_YEAR_S, 365.25 * 86400)
         self.assertEqual(c.SOLAR_NOMINAL_GM_M3_S2, 132712440 * 10**12)
+        self.assertEqual(c.KM_M, 10**3)
+        self.assertTrue(math.isclose(c.GPC_M, 1e9 * 648000 * c.AU_M / math.pi, rel_tol=2e-16))
+        self.assertEqual(c.HOUR_S, 60 * 60)
+        self.assertEqual(c.DAY_S, 24 * 60 * 60)
