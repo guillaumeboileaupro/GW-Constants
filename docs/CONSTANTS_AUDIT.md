@@ -18,6 +18,8 @@ or literals are outside this inventory.
 
 ## Remaining qualifications
 
+See the [CATpyLISA follow-up](CATPYLISA_CONSTANTS.md) for the versioned reference comparison and synthetic sensitivity measurements.
+
 | Value or convention | Observed use | Next qualification |
 | --- | --- | --- |
 | Solar mass in kg, including literal `1.98847e30` and Astropy `M_sun` | CATpyLISA priors and Galactic-binary/MBHB mass and amplitude conversions. See `gb/Prior.py`, `gb/Sangria_Analysis.py`, `gb/Sky_map.py` and `gb/Visualization.py` under `src/catpylisa`. | Identify the reference set used in each baseline. A mass derived from nominal solar GM and measured G must carry the choice and uncertainty of G. |
