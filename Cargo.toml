@@ -1,8 +1,9 @@
 [package]
 name = "gw-constants"
-version = "0.1.0"
+version = "0.1.1"
 edition = "2021"
 license = "GPL-3.0-only"
+repository = "https://github.com/guillaumeboileaupro/GW-Constants"
 description = "Versioned SI physical and GW detector reference constants"
 [lib]
 path = "src/lib.rs"

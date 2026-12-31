@@ -1,11 +1,18 @@
 {
   "schema_version": 1,
-  "catalog_version": "0.1.0",
+  "catalog_version": "0.1.1",
   "constants": [
     {"name": "C_M_S", "value": "299792458.0", "unit": "m/s", "kind": "exact_si", "standard_uncertainty": "0", "reference": "SI/CODATA 2022", "source": "https://physics.nist.gov/cuu/pdf/wall_2022.pdf"},
     {"name": "G_M3_KG_S2", "value": "6.67430e-11", "unit": "m^3/(kg s^2)", "kind": "measured", "standard_uncertainty": "1.5e-15", "reference": "CODATA 2022", "source": "https://physics.nist.gov/cuu/pdf/wall_2022.pdf"},
     {"name": "AU_M", "value": "149597870700.0", "unit": "m", "kind": "exact_conversion", "standard_uncertainty": "0", "reference": "IAU 2012 Resolution B2", "source": "https://www.iau.org/static/resolutions/IAU2012_English.pdf"},
+    {"name": "KM_M", "value": "1000", "unit": "m", "kind": "exact_conversion", "standard_uncertainty": "0", "reference": "BIPM SI Brochure: kilo is the exact decimal prefix 10^3", "source": "https://www.bipm.org/en/measurement-units/si-prefixes"},
+    {"name": "PC_M", "value": "3.0856775814913673e16", "unit": "m", "kind": "exact_conversion", "standard_uncertainty": "0", "reference": "IAU 2015 B2: pc = (648000/pi) au; rounded binary64", "source": "https://www.iau.org/static/resolutions/IAU2015_English.pdf"},
     {"name": "MPC_M", "value": "3.085677581491367e22", "unit": "m", "kind": "exact_conversion", "standard_uncertainty": "0", "reference": "IAU 2015: pc = (648000/pi) au; Mpc = 10^6 pc; rounded binary64", "source": "https://www.iau.org/static/resolutions/IAU2015_English.pdf"},
+    {"name": "GPC_M", "value": "3.0856775814913673e+25", "unit": "m", "kind": "exact_conversion", "standard_uncertainty": "0", "reference": "IAU 2015 B2: Gpc = 10^9 (648000/pi) au; rounded binary64", "source": "https://www.iau.org/static/resolutions/IAU2015_English.pdf"},
+    {"name": "HOUR_S", "value": "3600", "unit": "s", "kind": "exact_conversion", "standard_uncertainty": "0", "reference": "BIPM SI Brochure, table 8: hour", "source": "https://www.bipm.org/en/web/guest/publications/si-brochure"},
+    {"name": "DAY_S", "value": "86400", "unit": "s", "kind": "exact_conversion", "standard_uncertainty": "0", "reference": "BIPM SI Brochure, table 8: day", "source": "https://www.bipm.org/en/web/guest/publications/si-brochure"},
+    {"name": "JULIAN_YEAR_S", "value": "31557600", "unit": "s", "kind": "exact_conversion", "standard_uncertainty": "0", "reference": "IAU Recommendations concerning Units, section 5.15: 365.25 days of 86400 SI seconds", "source": "https://iauarchive.eso.org/publications/proceedings_rules/units/"},
+    {"name": "SOLAR_NOMINAL_GM_M3_S2", "value": "1.3271244e20", "unit": "m^3/s^2", "kind": "exact_conversion", "standard_uncertainty": "0", "reference": "IAU 2015 B3: exact nominal solar mass parameter for unit conversion", "source": "https://www.iau.org/static/resolutions/IAU2015_English.pdf"},
     {"name": "LISA_NOMINAL_ARM_M", "value": "2.5e9", "unit": "m", "kind": "detector_reference", "standard_uncertainty": null, "reference": "LISA current mission nominal separation; not actual retarded arm", "source": "https://www.esa.int/articles/about-us/directorates/science/lisa/lisa-factsheet"},
     {"name": "LISA_NOMINAL_LASER_WAVELENGTH_M", "value": "1064e-9", "unit": "m", "kind": "detector_reference", "standard_uncertainty": null, "reference": "ESA LISA Definition Study Report section 5.3.4", "source": "https://www.cosmos.esa.int/documents/15452792/15452811/LISA_DEFINITION_STUDY_REPORT_ESA-SCI-DIR-RP-002_Public%2B%281%29.pdf"},
     {"name": "ET_TRIANGLE_2020_ARM_M", "value": "10000.0", "unit": "m", "kind": "detector_reference", "standard_uncertainty": null, "reference": "ET Design Report Update 2020, triangular arm cavity; not a universal ET geometry", "source": "https://www.einsteintelescope-emr.eu/wp-content/uploads/2024/05/ET-0007B-20_ETDesignReportUpdate2020.pdf"}

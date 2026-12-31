@@ -31,4 +31,16 @@ from gw_constants import C_M_S, CATALOG_VERSION, CATALOG_SHA256
 The catalog hash records exact contents; pin compatible Git commits or
 released versions. `python3 scripts/generate.py --check` detects drift.
 CI checks bitwise parity in native Rust and C++ and exact Python values.
+For CMake consumers, install the package with `cmake --install` and add
+the installation prefix to `CMAKE_PREFIX_PATH`. Load version 0.1.1 with
+`find_package(gw_constants 0.1.1 CONFIG REQUIRED)` and link to
+`gw::gw_constants`.
+
+On Linux, build and verify the versioned Rust crate, Python source
+distribution and wheel with `bash scripts/qualify-packages.sh OUTPUT_DIR`.
+Use Python 3.10 or later with `build`, `setuptools>=77` and `wheel`
+installed in your build environment. The check compiles an external Rust
+consumer against the unpacked crate and installs the wheel in a fresh
+virtual environment before checking its catalog.
+
 License GPL-3.0-only.
