@@ -65,3 +65,19 @@ their manifest had identical SHA-256 checksums before and after the
 test run and matched the CATpyLISA tracked files. Those tests protect
 the existing reference cases. The synthetic sensitivity check covers
 the additional prior and VGB conversion paths.
+
+## Follow-up with the repaired HDF5 reader
+
+[CATpyLISA commit 8315a35](https://github.com/guillaumeboileaupro/CATpyLISA/commit/8315a35)
+runs the three Sangria catalogue generators directly on a compact synthetic
+HDF5 file using the existing SNR calculations. In a separate replay of
+the sensitivity audit with the repaired reader, all 18 reported shifts
+agreed to six decimal places in ppm. The six CAT-06 cases also produced
+37 byte-identical arrays before and after the reader fix. Real Sangria
+team-submission data and plots remain outside this qualification.
+
+A follow-up scan covered 339 tracked source and notebook files in the
+22 other local GW checkouts. The matches were the earlier GW-Constants
+audit harness and four LISA-Noise scripts. The LISA-Noise readers use
+HDF5 slicing or materialize datasets as arrays. The scan found no other
+confirmed instance of the same direct Dataset transpose defect.
