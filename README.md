@@ -30,5 +30,6 @@ from gw_constants import C_M_S, CATALOG_VERSION, CATALOG_SHA256
 
 The catalog hash records exact contents; pin compatible Git commits or
 released versions. `python3 scripts/generate.py --check` detects drift.
+See the [notebook interface](docs/NOTEBOOK_INTERFACE.md) for a machine-readable table and its checks.
 CI checks bitwise parity in native Rust and C++ and exact Python values.
 License GPL-3.0-only.
